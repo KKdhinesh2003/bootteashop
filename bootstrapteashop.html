@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEA SHOP</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            background-color: blanchedalmond;
+        }
+
+        /* NAVBAR */
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            font-size: 24px;
+            background-color: aquamarine;
+            color: black;
+        }
+
+        .navbar-brand img {
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* CAROUSEL */
+        .carousel-item img {
+            width: 50%;
+            height: 450px;
+            object-fit: cover;
+            display: block;
+            margin: auto;
+        }
+
+        /* CAROUSEL INDICATORS */
+        .carousel-indicators {
+            justify-content: center;
+        }
+
+        /* TEA BOX */
+        .tea-box {
+            background-color: #f5f0e6;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            height: 100%;
+        }
+
+        /* TEA IMAGES */
+        .tea-box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+
+        <div class="container-fluid">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+                <img src="./TEASHOP.jpg" alt="Tea Shop Logo" width="50" height="50">
+                TEA SHOP
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mynavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mynavbar">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">HOME</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">ABOUT & COLLECTIONS</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">CONTACT</a>
+                    </li>
+
+                </ul>
+
+                <!-- SEARCH BAR -->
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search item">
+
+                    <button class="btn btn-primary" type="button">
+                        Search
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- IMAGE CAROUSEL -->
+    <div id="demo" class="carousel slide mt-4" data-bs-ride="carousel">
+
+        <!-- INDICATORS -->
+        <div class="carousel-indicators">
+
+            <button type="button" data-bs-target="#demo"
+                data-bs-slide-to="0" class="active"></button>
+
+            <button type="button" data-bs-target="#demo"
+                data-bs-slide-to="1"></button>
+
+            <button type="button" data-bs-target="#demo"
+                data-bs-slide-to="2"></button>
+
+        </div>
+
+        <!-- CAROUSEL IMAGES -->
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="./teashop1.jpeg" alt="Tea Shop Image">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./teashop4.jpeg" alt="Tea Collection">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./teashop5.jpeg" alt="Tea Varieties">
+            </div>
+
+        </div>
+
+        <!-- PREVIOUS BUTTON -->
+        <button class="carousel-control-prev" type="button"
+            data-bs-target="#demo" data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+        <!-- NEXT BUTTON -->
+        <button class="carousel-control-next" type="button"
+            data-bs-target="#demo" data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+    </div>
+
+
+    <!-- FOUR TEA COLLECTIONS -->
+    <div class="container mt-5">
+
+        <div class="row g-3">
+
+            <div class="col-sm-3">
+                <div class="tea-box">
+
+                    <img src="./greentea.jpeg" alt="Green Tea">
+
+                    <h5>GREEN TEA</h5>
+                    <p>Fresh and healthy tea.</p>
+
+                </div>
+            </div>
+
+            <div class="col-sm-3">
+                <div class="tea-box">
+
+                    <img src="./blacktea.jpeg" alt="Black Tea">
+
+                    <h5>BLACK TEA</h5>
+                    <p>Rich and refreshing tea.</p>
+
+                </div>
+            </div>
+
+            <div class="col-sm-3">
+                <div class="tea-box">
+
+                    <img src="./masala.jpeg" alt="Masala Tea">
+
+                    <h5>MASALA TEA</h5>
+                    <p>Traditional Indian tea.</p>
+
+                </div>
+            </div>
+
+            <div class="col-sm-3">
+                <div class="tea-box">
+
+                    <img src="./herbal.jpeg" alt="Herbal Tea">
+
+                    <h5>HERBAL TEA</h5>
+                    <p>Delicious herbal tea.</p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    
+<!-- FOOTER -->
+<footer class="bg-dark text-white mt-5 pt-5 pb-3">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- ABOUT SHOP -->
+            <div class="col-md-4 mb-4">
+
+                <h4 class="text-warning">TEA SHOP</h4>
+
+                <p>
+                    Enjoy the taste of freshness with our delicious
+                    collection of Green Tea, Black Tea, Masala Tea
+                    and Herbal Tea.
+                </p>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-md-4 mb-4">
+
+                <h5 class="text-warning">QUICK LINKS</h5>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">About & collections</a></li>
+
+                    
+
+                    <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- CONTACT DETAILS -->
+            <div class="col-md-4 mb-4">
+
+                <h5 class="text-warning">CONTACT US</h5>
+
+                <p>📍 Coimbatore, Tamil Nadu</p>
+
+                <p>📞 +91 6374254475</p>
+
+                <p>✉️ teashop@gmail.com</p>
+
+            </div>
+
+        </div>
+
+        <hr class="bg-white">
+
+        <!-- COPYRIGHT -->
+        <div class="text-center">
+
+            <p class="mb-0">
+                &copy; 2026 TEA SHOP. All Rights Reserved.
+            </p>
+
+            <small>Made with ❤️ for Tea Lovers</small>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
